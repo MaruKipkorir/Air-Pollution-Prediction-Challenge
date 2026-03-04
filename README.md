@@ -216,12 +216,6 @@ The final feature space captures:
 
 ---
 
-Excellent — this is a properly structured stacked ensemble. Below is a professional, technically precise README section describing your modeling pipeline.
-
-You can paste this under:
-
----
-
 # Modeling Strategy
 
 ## Overview
